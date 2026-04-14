@@ -80,7 +80,8 @@ with st.sidebar:
         user_goals[metric.lower()] = [low, high]
 
     st.divider()
-    st.link_button("Give Feedback!", "https://forms.gle/2EycjgeLpoKW8RKDA", use_container_width=True)
+    st.write("Help improve HyperMenu!")
+    st.link_button("Give Feedback", "https://forms.gle/2EycjgeLpoKW8RKDA", use_container_width=True)
 
 if st.button("Find Meals!"):
     with st.spinner("Fetching menu..."):

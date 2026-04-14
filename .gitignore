@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+.idea/
+
+.streamlit/
+
+.DS_Store
+Thumbs.db
